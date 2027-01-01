@@ -182,3 +182,5 @@ entries:
     value: 106.4
   - date: 2026-12-31
     value: 106.6
+  - date: 2027-01-01
+    value: 107.3
